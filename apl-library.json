@@ -1,20 +1,20 @@
 {
-  "name": "translate",
-  "package": "translate",
-  "version": "1.0.0",
-  "title": "مكتبة translate — مكتبة translate للغة APL للغة APL",
-  "description": "مكتبة translate للغة APL. كلمات عربية للغة APL تلف حزمة translate.",
-  "entry": "translate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "translate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "translate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-translate"
+ "name": "translate",
+ "package": "translate",
+ "version": "1.0.0",
+ "title": "مكتبة translate للغة APL",
+ "description": "مكتبة translate للغة APL. كلمات عربية للغة APL تلف حزمة translate.",
+ "entry": "translate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "translate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "translate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-translate"
 }
