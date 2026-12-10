@@ -3,7 +3,7 @@
  "package": "translate",
  "version": "1.0.0",
  "title": "مكتبة translate للغة APL",
- "description": "مكتبة translate للغة APL. كلمات عربية للغة APL تلف حزمة translate.",
+ "description": "ترجمة النصوص سطريًا وبرمجيًا بأسماء عربية: اللغات والمزوّدون.",
  "entry": "translate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
